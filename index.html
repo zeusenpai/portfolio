@@ -1,30 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&display=swap"
-   rel="stylesheet">
-  <link href="styles/all.css" rel="stylesheet">
-  <link rel="stylesheet" href="styles/main.css">
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/all.css" />
   <title>Abhiram V.S</title>
+  <link rel="shortcut icon" href="img/terminal.png" type="image">
 </head>
+
 <body>
   <div class="container">
-    <div class="menu">
-      <div class="buttons-flex">
-      <div class="button red"></div>
-      <div class="button yellow"></div>
-      <div class="button green"></div>
+
+    <main>
+      <h1>[abi@archbtw ~]$<span class="cursor-main">|</span></h1>
+      <h3>Portfolio Stuff:</h3>
+      <ul id="main-list">
+        <li id="about">/about me</li>
+        <li id="skills">/skills</li>
+        <li id="socials">/socials</li>
+        <li id="contact">/contact</li>
+      </ul>
+    </main>
+  </div>
+
+  <div class="hidden">
+    <div id="about-content">
+      <h2>[abi@archbtw ~]$ cat about_me.txt</h2>
+      <p>Hey, I'm Abhiram</p>
+      <p>
+        A B.Tech CSE student at Adi Shankara Institute of Engineering and Technology. I'm a tech enthusiast who loves diving into backend development, cybersecurity, and system administration. Always curious about how things work behind the scenes and excited to build and secure cool stuff.<span class="cursor">|</span>
+      </p>
     </div>
-    <div class="title">
-      <a href="#"><h1><i class='fab fa-terminal'></i> Terminal</h1></a>
+
+    <div id="skills-content">
+      <h2>[abi@archbtw ~]$ cat skills.txt</h2>
+      <p>unlocked skills: </p>
+      <div class="list">
+        <ul>
+          <li><i class='fab fa-html5 white'></i> HTML</li>
+          <li><i class='fab fa-css3 white'></i> CSS</li>
+          <li><i class='fab fa-js white'></i> JavaScript</li>
+          <li><i class='fab fa-python white'></i> Python</li>
+          <li><i class='fab fa-c white'></i> C/C++</li>
+          <li><i class='fab fa-java white'></i> Java</li>
+          <li>Django<span class="cursor">|</span></li>
+
+        </ul>
+      </div>
     </div>
+
+    <div id="socials-content">
+      <h2>[abi@archbtw ~]$ cat socials.txt</h2>
+      <p>These are my socials: </p>
+      <div class="list">
+        <ul>
+          <li><a href='https://github.com/zeusenpai' target='_blank'><i class='fab fa-github white'></i> github.com/zeusenpai</a></li>
+          <li><a href='https://www.linkedin.com/in/abhiramvs404/' target='_blank'><i class='fab fa-linkedin white'></i> linkedin.com/in/abhiramvs404</a></li>
+          <li><a href='https://www.instagram.com/a.b.i999' target='_blank'><i class='fab fa-instagram white'></i> instagram.com/a.b.i999</a><span class="cursor">|</span></li>
+
+        </ul>
+      </div>
     </div>
-    <div id="app">
+
+    <div id="contact-content">
+      <h2>[abi@archbtw ~]$ cat socials.txt</h2>
+      <p>You can contact me at the email below or just hit me up at any of my socials.</p>
+      <ul>
+        <li>Email: abhiramvs81@gmail.com<span class="cursor">|</span></li>
+      </ul>
     </div>
   </div>
 
-  <script src="scripts/main.js"></script>  
+  <script src="js/winbox.bundle.js"></script>
+  <script src="js/main.js"></script>
+  <script src="https://kit.fontawesome.com/ef9859eba5.js" crossorigin="anonymous"></script>
 </body>
+
 </html>
