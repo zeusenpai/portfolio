@@ -8,7 +8,7 @@
 
 :root {
   --text-color: #d4be98;
-  --text-color2: #fffS;
+  --text-color2: #fff;
 }
 
 body {
@@ -81,6 +81,16 @@ nav ul li {
 #main-list li{
   color: var(--text-color);
   cursor: pointer;
+}
+
+.experience-list ul{
+  list-style-type: circle;
+  padding-left: 1vw;
+}
+
+.volunteering-list ul{
+  list-style-type: circle;
+  padding-left: 1vw;
 }
 
 .container {

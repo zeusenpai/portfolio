@@ -1,0 +1,115 @@
+body {
+  margin: 0;
+  background-color: #333;
+  color: #d4be98;
+  font-family: 'Fira Mono', monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.terminal {
+  padding: 20px 30px;
+  border-radius: 8px;
+  overflow-x: auto;
+  max-width: 800px;
+}
+
+.terminal p {
+    text-align: justify;
+}
+
+.terminal-content {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.image-section img {
+  width: 260px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.image-section img:hover {
+  transform: scale(1.05);
+}
+
+.bio-paragraph {
+  display: none;
+  padding: 40px;
+  max-width: 800px;
+  margin: 50px auto;
+  font-family: 'Fira Mono', monospace;
+  color: #d4be98;
+  line-height: 1.8;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+
+.info-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.username {
+  font-weight: bold;
+  color: #bd1b1b;
+  margin-bottom: 10px;
+}
+
+.info-section p {
+  margin: 4px 0;
+}
+
+hr {
+  border: 1px solid #d4be98;
+  width: 100%;
+  margin: 6px 0 12px 0;
+}
+
+/* Scrollbar styling */
+.terminal::-webkit-scrollbar {
+  width: 8px;
+}
+
+.terminal::-webkit-scrollbar-track {
+  background: #181825;
+}
+
+.terminal::-webkit-scrollbar-thumb {
+  background-color: #313244;
+  border-radius: 4px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .terminal-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .image-section img {
+    width: 100px;
+  }
+}
+
+.cursor {
+  font-weight: 700;
+  animation: 1s blink step-end infinite;
+}
+
+@keyframes blink {
+  from,
+  to {
+    color: transparent;
+  }
+
+  50% {
+    color: #d4be98;
+  }
+}
