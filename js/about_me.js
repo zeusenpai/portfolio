@@ -1,16 +1,21 @@
 const profileImage = document.getElementById("profileImage");
-const imageSection = document.getElementById("imageSection");
-const terminalSection = document.getElementById("terminalDiv")
+const winTitle = document.getElementById("wintitle");
+const terminalSection = document.getElementById("terminalDiv");
 const bioParagraph = document.getElementById("bioParagraph");
+const resume = document.getElementById("resume");
 
 profileImage.addEventListener("click", () => {
+  winTitle.style.display="none";
   terminalSection.style.display = "none";
   bioParagraph.style.display = "block";
+  resume.style.display = "flex";
 });
 
 bioParagraph.addEventListener("click", () => {
+  winTitle.style.display="flex";
   terminalSection.style.display = "flex";
   bioParagraph.style.display = "none";
+  resume.style.display = "none";
 });
 
 document.getElementById("github-btn").onclick = function () {

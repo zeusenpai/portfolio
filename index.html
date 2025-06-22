@@ -5,8 +5,10 @@
   <meta charset="UTF-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
   <link rel="stylesheet" href="css/all.css" />
+  <link rel="stylesheet" href="css/about_me.css">
+  <link rel="stylesheet" href="css/style.css" />
   <title>Abhiram V.S</title>
   <link rel="shortcut icon" href="img/terminal.png" type="image">
 </head>
@@ -17,6 +19,7 @@
     <main>
       <h1>[abi@archbtw ~]$<span class="cursor-main">|</span></h1>
       <h3>Portfolio Stuff:</h3>
+      <div class="main-list">
       <ul id="main-list">
         <li id="about">/about me</li>
         <li id="skills">/skills</li>
@@ -25,16 +28,52 @@
         <li id="projects">/projects</li>
         <li id="contact">/contact</li>
       </ul>
+      </div>
     </main>
   </div>
 
   <div class="hidden">
     <div id="about-content">
-      <h2>[abi@archbtw ~]$ cat about_me.txt</h2>
-      <p>Hey, I'm Abhiram</p>
-      <p>
-        A B.Tech CSE student at Adi Shankara Institute of Engineering and Technology. I'm a tech enthusiast who loves diving into backend development, cybersecurity, and system administration. Always curious about how things work behind the scenes and excited to build and secure cool stuff.<span class="cursor">|</span>
-      </p>
+      <div class="terminal">
+      <h2 id="wintitle">[abi@archbtw ~]$ about me</h2>
+  <div class="terminal-content" id="terminalDiv">
+    <div class="image-section">
+      <img src="img/abhiram-bitmoji.png" alt="Abhiram V.S" id="profileImage">
+    </div>
+    <div class="info-section">
+      <p class="username">abi@archbtw</p>
+      <hr>
+      <p>💻 Name: Abhiram V.S</p>
+      <p>⏳ Uptime: 21 years (and counting)</p>
+      <p>⚡ CPU: Brain i9 (Hyper-curiosity TurboBoost)</p>
+      <p>🎮 GPU: Imagination RTX (renders weird ideas)</p>
+      <p>📚 Motto: “If it breaks, I probably touched it.”</p>
+      <hr>
+      <p>Socials:</p>
+      <div class="btn-group">
+        <form target="_blank" action="https://github.com/zeusenpai">
+            <button type="submit" class="btn btn-outline-danger"><i class="fab fa-github white"></i> GitHub</button>
+        </form>
+        <form target="_blank" action="https://www.linkedin.com/in/abhiramvs404/">
+            <button type="submit" class="btn btn-outline-success"><i class="fab fa-linkedin white"></i> LinkedIn</button>
+        </form>
+        <form target="_blank" action="https://www.instagram.com/a.b.i999">
+            <button type="submit" class="btn btn-outline-warning"><i class="fab fa-instagram white"></i> Instagram</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="bio-paragraph" id="bioParagraph">
+    <h3>Bio</h3>
+    <p>
+      I'm Abhiram, a B.Tech CSE student at Adi Shankara Institute of Engineering and Technology. I'm a tech enthusiast into backend development, cybersecurity, and system administration. Curious about how things work behind the scenes and excited to build and secure cool stuff.
+      <span class="cursor">|</span>
+    </p>
+  </div>
+  <div class="resume" id="resume">
+      <button type="button" class="btn btn-outline-light" onclick="location.href='Resources/abhiramvs_resume.pdf';">Download Resume</button>
+  </div>
+</div>
     </div>
 
     <div id="skills-content">
@@ -75,11 +114,17 @@
       <div class="volunteering-list">
         <ul>
           <li>
-            <h3>Penetration Tester Intern</h3>
-            <h5>Deltaware Solutions</h5>
-            <small>june 2025 - june 2025</small>
+            <h4>Media Team - TinkerHub ASIET</h4>
+            <small>2023 - 2024</small>
           </li>
-
+          <li>
+            <h4>Design Team - CSI ASIET</h4>
+            <small>2025 - Present</small>
+          </li>
+          <li>
+            <h4>Design Team - HackClub ASIET</h4>
+            <small>2025 - Present</small>
+          </li>
         </ul>
       </div>
     </div>
@@ -112,6 +157,10 @@
 
   <script src="js/winbox.bundle.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/about_me.js"></script>  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js" integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK" crossorigin="anonymous"></script>
   <script src="https://kit.fontawesome.com/ef9859eba5.js" crossorigin="anonymous"></script>
 </body>
 

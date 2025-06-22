@@ -74,13 +74,36 @@ nav ul li {
   cursor: pointer;
 }
 
+.list ul{
+  padding-left: 1vw;
+}
+
 .list li{
   color: var(--text-color2)
 }
 
+.list ul li{
+  margin-bottom: 8px;
+  transition: transform 0.3s ease;
+}
+
+.list ul li:hover{
+  transform: scale(1.03);
+}
+
 #main-list li{
+  margin-left: -20px;
+  font-size: 24px;
   color: var(--text-color);
   cursor: pointer;
+}
+
+.main-list ul li{
+  transition: transform 0.3s ease;
+}
+
+.main-list ul li:hover{
+  transform: scale(1.03);
 }
 
 .experience-list ul{
@@ -88,9 +111,48 @@ nav ul li {
   padding-left: 1vw;
 }
 
+.experience-list ul li h3{
+  margin-bottom: 0px;
+}
+
+.experience-list ul li h5{
+  margin-bottom: 0px;
+}
+
+.experience-list ul li{
+  margin-bottom: 12px;
+  transition: transform 0.3s ease;
+}
+
+.experience-list ul li:hover{
+  transform: scale(1.03);
+}
+
 .volunteering-list ul{
   list-style-type: circle;
   padding-left: 1vw;
+}
+
+.volunteering-list ul li:hover{
+  transform: scale(1.03);
+}
+
+.volunteering-list ul li h4{
+  margin-bottom: 0px;
+}
+
+.volunteering-list ul li{
+  margin-bottom: 12px;
+  transition: transform 0.3s ease;
+}
+
+#contact-content ul li{
+  transition: transform 0.3s ease;
+  margin-bottom: 8px;
+}
+
+#contact-content ul li:hover{
+  transform: scale(1.03);
 }
 
 .container {

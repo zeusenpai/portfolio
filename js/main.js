@@ -11,6 +11,10 @@ const experienceContent = document.querySelector('#experience-content')
 const volunteeringContent = document.querySelector('#volunteering-content')
 const projectsContent = document.querySelector('#projects-content')
 const contactContent = document.querySelector('#contact-content')
+const profileImage = document.getElementById("profileImage");
+const terminalSection = document.getElementById("terminalDiv")
+const bioParagraph = document.getElementById("bioParagraph");
+
 
 const isMobile = window.innerWidth <= 768;
 
@@ -24,14 +28,14 @@ if (isMobile) {
 }
 
 else {
-  /*
+  
 about.addEventListener('click', () => {
   const aboutBox = new WinBox({
-    title: 'about_me.txt',
+    title: 'about_me.sh',
     background: "#d4be98",
     // modal: true,
-    width: '700px',
-    height: '500px',
+    width: '1020px',
+    height: '650px',
     top: 50,
     right: 50,
     bottom: 50,
@@ -45,11 +49,12 @@ about.addEventListener('click', () => {
     },
   })
 })
-  */
+  
+/*
 about.addEventListener('click', () => {
   const aboutBox = new WinBox({
     title: 'about_me.html',
-    width: '850px',
+    width: '950px',
     height: '650px',
     top: 50,
     right: 50,
@@ -64,7 +69,7 @@ about.addEventListener('click', () => {
     },
   })
 })
-
+*/
 experience.addEventListener('click', () => {
   const experienceBox = new WinBox({
     title: 'experience.txt',
@@ -127,7 +132,7 @@ skills.addEventListener('click', () => {
   const skillsBox = new WinBox({
     title: 'skills.txt',
     width: '600px',
-    height: '400px',
+    height: '520px',
     top: 150,
     right: 50,
     bottom: 50,
