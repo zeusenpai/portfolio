@@ -3,18 +3,30 @@ body {
   background-color: #333;
   color: #d4be98;
   font-family: 'Fira Mono', monospace;
+  min-height: 100vh;
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  justify-content: flex-start;
   align-items: center;
-  height: 100vh;
+  padding: 50px 20px;
 }
 
 .terminal {
-  padding: 20px 30px;
-  border-radius: 8px;
+  align-items: center;
+  padding: 30px 40px;
+  border-radius: 12px;
   overflow-x: auto;
-  max-width: 800px;
+  max-width: 1000px;
+  width: 90%;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  /* move left */
+  transform: translateX(-30px);
 }
+
 
 .terminal p {
     text-align: justify;
@@ -34,7 +46,7 @@ body {
 }
 
 .image-section img:hover {
-  transform: scale(1.05);
+  transform: scale(1.03);
 }
 
 .bio-paragraph {
@@ -47,8 +59,12 @@ body {
   line-height: 1.8;
   border-radius: 12px;
   cursor: pointer;
+  transition: transform 0.3s ease;
 }
 
+.bio-paragraph:hover {
+  transform: scale(1.08);
+}
 
 .info-section {
   display: flex;

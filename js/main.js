@@ -15,7 +15,7 @@ const contactContent = document.querySelector('#contact-content')
 const isMobile = window.innerWidth <= 768;
 
 if (isMobile) {
-  about.addEventListener("click", () => window.location.href = "about_me.html");
+  about.addEventListener("click", () => window.location.href = "about_me_mobile.html");
   skills.addEventListener("click", () => window.location.href = "skills.html");
   experience.addEventListener("click", () => window.location.href = "experience.html");
   volunteering.addEventListener("click", () => window.location.href = "volunteering.html");
@@ -51,6 +51,10 @@ about.addEventListener('click', () => {
     title: 'about_me.html',
     width: '850px',
     height: '650px',
+    top: 50,
+    right: 50,
+    bottom: 50,
+    left: 50,
     url: "/about_me.html",
     onfocus: function () {
       this.setBackground('#252423')

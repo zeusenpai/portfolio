@@ -1,0 +1,124 @@
+/* Base Reset */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #333;
+  color: #d4be98;
+  font-family: 'Fira Mono', monospace;
+}
+
+/* Terminal Container */
+.terminal {
+  padding: 24px;
+  border-radius: 8px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* Title */
+.terminal h2 {
+    padding-top: 20px;
+    padding-left: 30px;
+  text-align: left;
+  font-size: 22px;
+  margin-bottom: 24px;
+}
+
+/* Terminal Content Layout */
+.terminal-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+/* Profile Image */
+.image-section img {
+  width: 280px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.image-section img:hover {
+  transform: scale(1.05);
+}
+
+/* Info Section */
+.info-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: center;
+}
+
+.username {
+  font-weight: bold;
+  color: #bd1b1b;
+  margin-bottom: 12px;
+  font-size: 24px;
+}
+
+.info-section p {
+  margin: 8px 0;
+  font-size: 20px;
+}
+
+hr {
+  border: 1px solid #d4be98;
+  width: 80%;
+  margin: 10px 0 14px;
+}
+
+/* Social Buttons */
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn-group button {
+  font-size: 15px;
+  padding: 8px 14px;
+}
+
+/* Bio Paragraph */
+.bio-paragraph {
+  margin-top: 36px;
+  padding: 24px;
+  font-size: 16px;
+  text-align: justify;
+  border-radius: 8px;
+  line-height: 1.8;
+}
+
+.bio-paragraph h3 {
+  text-align: center;
+  margin-bottom: 18px;
+  font-size: 24px;
+}
+
+.bio-paragraph p {
+  font-size: 18px;
+}
+
+.cursor {
+  font-weight: 700;
+  animation: 1s blink step-end infinite;
+}
+
+@keyframes blink {
+  from,
+  to {
+    color: transparent;
+  }
+  50% {
+    color: #d4be98;
+  }
+}
+
+/* Hide Scrollbar for Clean Mobile Look */
+::-webkit-scrollbar {
+  display: none;
+}
