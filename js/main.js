@@ -16,16 +16,22 @@ const isMobile = window.innerWidth <= 768;
 
 if (isMobile) {
   about.addEventListener("click", () => window.location.href = "about_me.html");
+  skills.addEventListener("click", () => window.location.href = "skills.html");
+  experience.addEventListener("click", () => window.location.href = "experience.html");
+  volunteering.addEventListener("click", () => window.location.href = "volunteering.html");
+  projects.addEventListener("click", () => window.location.href = "projects.html");
+  contact.addEventListener("click", () => window.location.href = "contact.html");
 }
 
 else {
+  /*
 about.addEventListener('click', () => {
   const aboutBox = new WinBox({
     title: 'about_me.txt',
     background: "#d4be98",
     // modal: true,
     width: '700px',
-    height: '400px',
+    height: '500px',
     top: 50,
     right: 50,
     bottom: 50,
@@ -39,7 +45,21 @@ about.addEventListener('click', () => {
     },
   })
 })
-
+  */
+about.addEventListener('click', () => {
+  const aboutBox = new WinBox({
+    title: 'about_me.html',
+    width: '850px',
+    height: '650px',
+    url: "/about_me.html",
+    onfocus: function () {
+      this.setBackground('#252423')
+    },
+    onblur: function () {
+      this.setBackground('#777')
+    },
+  })
+})
 
 experience.addEventListener('click', () => {
   const experienceBox = new WinBox({
